@@ -1,4 +1,4 @@
-# Requirements for SQLPowerShellDoc
+# Requirements for SQLPowerDoc
 
 ### Requirements
 
